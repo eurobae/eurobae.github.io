@@ -108,9 +108,9 @@ author:
   location         : "Hong Kong"
   email            :
   links:
-    - label: "eurobae@kaist.ac.kr"
+    - label: "eurobae@cuhk.edu.hk"
       icon: "fas fa-fw fa-envelope-square"
-      url: "mailto:eurobae@kaist.ac.kr"
+      url: "mailto:eurobae@cuhk.edu.hk"
     - label: "Website"
       icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
