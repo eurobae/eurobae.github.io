@@ -14,17 +14,14 @@ classes: wide
 * Data-Driven Platform Design, E-Commerce, Platform Operations
 
 # Working Papers
+* **Two Sides of Faster Delivery: Limited Spillovers and Uneven Benefits of Platform Fulfillment** (with Daegon Cho, Soo-Haeng Cho, Jin Soo Han, and Yeongwoo Kim)
 * **Will Cryptocurrency-Based Loyalty Programs Thrive as Coin Prices Rise? Empirical Evidence from a Ride-Hailing Platform** (with Hyeokkoo Eric Kwon, Jaywon Lee, and Daegon Cho)
-  - In preparation for submission
-  - Presented at CIST 2025
-* **Two Sides of Same-Day Delivery: Evaluating the Spillover Effects of Platform Fulfillment on Third-Party Sales** (with Daegon Cho, Soo-Haeng Cho, Jin Soo Han, and Yeongwoo Kim)
-  - Under revision for resubmission to _Manufacturing & Service Operations Management_
-     - 1st decision: Reject and Resubmit
-  - Presented at CIST 2023 and INFORMS Annual Meeting 2024
 
-# Conference Proceedings
-* Euro Bae, Joonhyuk Yang, Sunghan Ryu. Ad Aversion and In-App Purchases. _International Conference on Information Systems 2024 Proceedings_ 25.
-* Euro Bae, Daegon Cho. Do Token Incentives Work? An Empirical Study on a Ride-Hailing Platform. _International Conference on Information Systems 2019 Proceedings_ 5.
+# Other Publications and Conference Proceedings
+* Jaehyeong Park, Euro Bae, Daegon Cho, Donghoon Kim (2026) Cryptocurrency Denomination and NFT Pricing. _Economics Letters_ 268:113233.
+* Jiyong Park, Euro Bae (2025) Data (Center) Economy: The Impact of Data Centers on Firm Performance in Developing Economies. _Americas' Conference on Information Systems 2025 Proceedings_ 5.
+* Euro Bae, Joonhyuk Yang, Sunghan Ryu (2024) Ad Aversion and In-App Purchases. _International Conference on Information Systems 2024 Proceedings_ 25.
+* Euro Bae, Daegon Cho (2019) Do Token Incentives Work? An Empirical Study on a Ride-Hailing Platform. _International Conference on Information Systems 2019 Proceedings_ 5.
 
 # Teaching
 * Instructor, UNIST School of Business Administration
