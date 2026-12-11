@@ -3,12 +3,16 @@ layout: home
 author_profile: true
 classes: wide
 ---
+# Position
+* **CUHK Business School**
+  - Postdoctoral Fellow (August 2026 - Present)
+
 # Education
 * **KAIST College of Business**
-  - Ph.D., Management Engineering
-  - M.S., Management Engineering
+  - Ph.D., Management Engineering (2026)
+  - M.S., Management Engineering (2020)
 * **POSTECH**
-  - B.S., Industrial and Management Engineering
+  - B.S., Industrial and Management Engineering (2018)
 
 # Research Interests
 * Data-Driven Platform Design, E-Commerce, Platform Operations
