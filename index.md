@@ -4,15 +4,8 @@ author_profile: true
 classes: wide
 ---
 # Position
-* **CUHK Business School**
+* **CUHK Business School, The Chinese University of Hong Kong**
   - Postdoctoral Fellow (August 2026 - Present)
-
-# Education
-* **KAIST College of Business**
-  - Ph.D., Management Engineering (2026)
-  - M.S., Management Engineering (2020)
-* **POSTECH**
-  - B.S., Industrial and Management Engineering (2018)
 
 # Research Interests
 * Data-Driven Platform Design, E-Commerce, Platform Operations
@@ -30,3 +23,10 @@ classes: wide
 # Teaching
 * Instructor, UNIST School of Business Administration
   - MGT201 Management Information Systems (Fall 2023, 4.88/5.00)
+
+# Education
+* **KAIST College of Business**
+  - Ph.D., Management Engineering
+  - M.S., Management Engineering
+* **POSTECH**
+  - B.S., Industrial and Management Engineering
